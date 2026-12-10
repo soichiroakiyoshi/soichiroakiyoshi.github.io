@@ -1,0 +1,14 @@
+json
+{
+  "list": [
+    {
+      "id": "9b40213b-b6b2-4baf-9811-cc308493d2e8",
+      "articleId": "1",
+      "isFavorite": true,
+      "count": 240
+    }
+  ],
+  "total": 100,
+  "rpp": 50,
+  "page": 1
+}
